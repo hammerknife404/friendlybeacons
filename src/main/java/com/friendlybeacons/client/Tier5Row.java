@@ -27,8 +27,8 @@ import org.jetbrains.annotations.Nullable;
 /**
  * Tier 5 row in the Secondary Power column of the beacon screen: a 5-layer pyramid icon,
  * a "II" button (both powers at level II, drawn with both power icons) and a "+" third-power
- * button that steps to the next effect when clicked while selected. Greyed out until the 5th layer exists. Like vanilla
- * powers, the pick only applies when Done is pressed with a payment item.
+ * button that steps to the next effect when clicked while selected. Greyed out until the 5th layer
+ * exists. Like vanilla powers, the pick only applies when Done is pressed with a payment item.
  */
 public class Tier5Row extends AbstractWidget {
     private static final ResourceLocation PYRAMID = ResourceLocation.fromNamespaceAndPath(FriendlyBeacons.MOD_ID, "container/beacon/tier5_pyramid");

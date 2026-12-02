@@ -8,6 +8,7 @@ import net.minecraft.world.entity.animal.AbstractGolem;
 import net.minecraft.world.entity.animal.allay.Allay;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.player.Player;
+import org.jetbrains.annotations.Nullable;
 
 /** The four beacon target categories, stored as bits in an int. */
 public enum BeaconTargets {
@@ -42,6 +43,7 @@ public enum BeaconTargets {
     }
 
     /** Returns the category of an entity, or null if beacons should never affect it (e.g. armor stands). */
+    @Nullable
     public static BeaconTargets of(LivingEntity entity) {
         if (entity instanceof Player) return PLAYER;
         if (!(entity instanceof Mob mob)) return null;

@@ -61,14 +61,14 @@ public class FriendlyBeacons {
     public static final Supplier<AttachmentType<Integer>> BEACON_GLOW_TARGETS =
             intAttachment("beacon_glow_targets", BeaconSettings.GLOW_TARGETS_UNSET);
 
-    /**
-     * 1.3.0's single Glowing checkbox (1 = on, following the Affects checkboxes). Still registered
-     * so existing beacons load it; {@link #glowTargets} converts it once.
-     */
     /** Creative beacon tier selection, see {@link CreativeBeacon}. Synced to the client in the block update tag. */
     public static final Supplier<AttachmentType<Integer>> BEACON_CREATIVE_TIER =
             intAttachment("beacon_creative_tier", CreativeBeacon.DEFAULT_SELECTION);
 
+    /**
+     * 1.3.0's single Glowing checkbox (1 = on, following the Affects checkboxes). Still registered
+     * so existing beacons load it; {@link #glowTargets} converts it once.
+     */
     private static final Supplier<AttachmentType<Integer>> LEGACY_BEACON_GLOW = intAttachment("beacon_glow", 1);
 
     private static Supplier<AttachmentType<Integer>> intAttachment(String name, int defaultValue) {
