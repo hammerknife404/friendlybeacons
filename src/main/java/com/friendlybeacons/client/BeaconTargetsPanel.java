@@ -22,8 +22,8 @@ import org.jetbrains.annotations.Nullable;
 /**
  * Side panel next to the beacon screen: one checkbox per {@link BeaconTargets} category, with
  * a second column of tier 5 Glowing checkboxes on the right, a radius cycle button and a preview
- * of the beacon's powers. Kept to one panel on the left so
- * item list overlays such as JEI's on the right don't cover it.
+ * of the beacon's powers. Kept to one panel on the left so item list overlays such as JEI's on the
+ * right don't cover it.
  */
 public class BeaconTargetsPanel extends AbstractWidget {
     private static final ResourceLocation CHECKBOX = ResourceLocation.withDefaultNamespace("widget/checkbox");
