@@ -18,5 +18,6 @@ A NeoForge mod for Minecraft 1.21.1 that lets beacon effects apply to mobs, not 
 - [Beacon Screen](Beacon-Screen): the Affects panel, who each category covers, the Powers preview and the Radius button.
 - [Tier 5](Tier-5): the fifth layer, its bonus and Glowing.
 - [Configuration](Configuration): radii, tier 5 and server-wide effect toggles.
+- [Creative Beacon](Creative-Beacon): a creative-only beacon for testing any tier.
 - [How It Works](How-It-Works): what's stored on beacons and how the client and server talk.
 - [Building and Releasing](Building-and-Releasing): building from source, CI and releases.

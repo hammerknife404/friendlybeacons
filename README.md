@@ -9,6 +9,7 @@ A NeoForge mod for Minecraft 1.21.1 that lets beacon effects apply to mobs, not 
 - **Radius button:** shrink a beacon's reach to keep it off a mob farm next door. The default reach is larger than vanilla's.
 - **Tier 5:** an 11×11 fifth layer unlocks a 76-block radius, a bonus and Glowing for the mob types you pick.
 - **Server-wide effect toggles:** in game or in the config file.
+- **Creative Beacon:** a creative-only beacon for testing that acts as any tier without a pyramid.
 
 ## Requirements
 
@@ -26,6 +27,7 @@ See the [wiki](https://github.com/hammerknife404/friendlybeacons/wiki):
 - [Beacon Screen](https://github.com/hammerknife404/friendlybeacons/wiki/Beacon-Screen): categories, Powers preview, Radius
 - [Tier 5](https://github.com/hammerknife404/friendlybeacons/wiki/Tier-5), including Glowing
 - [Configuration](https://github.com/hammerknife404/friendlybeacons/wiki/Configuration) and commands
+- [Creative Beacon](https://github.com/hammerknife404/friendlybeacons/wiki/Creative-Beacon)
 - [How It Works](https://github.com/hammerknife404/friendlybeacons/wiki/How-It-Works)
 - [Building and Releasing](https://github.com/hammerknife404/friendlybeacons/wiki/Building-and-Releasing)
 
