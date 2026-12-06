@@ -88,6 +88,8 @@ In singleplayer, the mod list's **Config** button opens the same settings.
 
 With [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) installed, its item list and bookmarks keep clear of the side panel.
 
+With [Dread Patch](https://github.com/hammerknife404/dread-patch) installed, dread mobs a player summons with its spells (Summon Court, dread phantoms, Summon Dread Fish, Summon Dread Beast) count as Friendly, not Hostile. Dread mobs summoned by other mobs, such as Syndrigossa, stay Hostile.
+
 ## Requirements
 
 - Minecraft 1.21.1
