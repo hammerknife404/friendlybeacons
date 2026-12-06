@@ -1,5 +1,6 @@
 package com.friendlybeacons;
 
+import com.friendlybeacons.compat.DreadPatchCompat;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
@@ -47,6 +48,8 @@ public enum BeaconTargets {
     public static BeaconTargets of(LivingEntity entity) {
         if (entity instanceof Player) return PLAYER;
         if (!(entity instanceof Mob mob)) return null;
+        // Player-raised Dread Patch summons are monsters by class but fight for their caster.
+        if (DreadPatchCompat.isPlayerSummon(mob)) return FRIENDLY;
         if (mob instanceof Enemy) return HOSTILE;
         if (isFriendly(mob)) return FRIENDLY;
         return PASSIVE;
